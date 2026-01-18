@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background: linear-gradient(
+    90deg,
+    #000000,
+    #1c4e80,
+    #000000
+  );
+  padding: 14px;
+  text-align: center;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ===== Page background (navbar-inspired but softer) ===== */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #0b1320,
+    #1f3b5c,
+    #0b1320
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== App box (slightly enhanced) ===== */
+.to-do-app {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+.to-do-app h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Input row */
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.row button {
+  padding: 10px 20px;
+  border: none;
+  background: #1c4e80;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.row button:hover {
+  background: #163a5f;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+}
+
+ul li {
+  padding: 10px 40px 10px 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  position: relative;
+  cursor: pointer;
+  background: #fafafa;
+}
+
+/* Checked task */
+ul li.checked {
+  text-decoration: line-through;
+  color: #777;
+  background: #f0f0f0;
+}
+
+/* Delete (×) button */
+ul li span {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ff4d4d;
+  color: #ffffff;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+ul li span:hover {
+  background: #e60000;
+}
+
+/* Task count */
+#task-count {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #444;
+}
